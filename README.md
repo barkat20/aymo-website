@@ -1,21 +1,21 @@
-# Aymo Website
+# Aymo ERP Services Website
 
-Official product and SaaS landing page for **Aymo** — precision workflow intelligence for modern product teams.
+Official website for **Aymo ERP Services** — Odoo consulting, custom ERP engineering, systems integration, cloud hosting, team training, and enterprise IT services.
 
-## Features
+**Live Site:** https://barkat20.github.io/aymo-website/
 
-- **Interactive Operating Canvas**: Switch live between *Signal Triage*, *Release Pulse*, and *Decision Log* views and toggle completion states.
-- **Focus & ROI Estimator**: Dynamic team size and triage-overhead sliders calculating reclaimed engineering hours and annual focus value.
-- **Pricing & Billing Switch**: Annual (20% discount) vs. Monthly toggle across Starter, Pro, and Scale plans.
-- **Command Palette (`⌘K` / `Ctrl+K`)**: Keyboard-accessible quick navigation and workspace actions.
-- **Early Access Reservation**: Validated inline and modal workspace reservation flow with confirmation codes.
+## Covered ERP & IT Capabilities
+
+- **ERP Modules Explorer**: Interactive breakdown across *Finance & Compliance*, *Inventory & Manufacturing (MRP)*, and *HR, Payroll, CRM & POS*.
+- **Services**: Odoo consulting/customization/migration, custom ERP & bespoke software, API integrations & cloud hosting, and staff training + ongoing IT support.
+- **Consolidation ROI Estimator**: Interactive team size and manual reconciliation hours calculator.
+- **Engagement Models**: Project Rollout vs. Managed Partner SLA toggle across Discovery Audit, Full ERP Rollout, and Managed ERP & IT.
+- **Consultation Request & Command Palette (`⌘K` / `Ctrl+K`)**: Validated scope request forms and keyboard navigation.
 
 ## Local Preview
-
-Serve the static site from the repository root:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080` in your browser.
+Then open `http://localhost:8080`.

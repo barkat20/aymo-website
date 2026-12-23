@@ -1,123 +1,123 @@
 (() => {
   const WORKSPACE_DATA = {
-    triage: [
+    finance: [
       {
-        id: 'SIG-418',
-        title: 'Checkout webhook retry spikes on EU-West edge nodes',
-        source: 'GitHub PR #812 · Sentry Alert',
-        owner: 'Nadia K.',
-        eta: 'Today, 16:00',
-        status: 'Needs review',
-        done: false,
-        notes: 'Aymo correlated 14 customer reports in Slack #support directly to PR #812 idempotency key changes and queued a rollback-safe patch.',
-        actionLabel: 'Mark Signal Resolved',
-        doneLabel: 'Reopen Signal'
-      },
-      {
-        id: 'SIG-419',
-        title: 'Mobile Safari sticky toolbar jump during form focus',
-        source: 'Linear MOB-94 · Design QA',
-        owner: 'Tariq M.',
-        eta: 'Tomorrow',
-        status: 'Queued',
-        done: false,
-        notes: 'Visual diff verified on iOS 19 viewport. CSS viewport unit patch awaits final sign-off from design engineering.',
-        actionLabel: 'Mark Signal Resolved',
-        doneLabel: 'Reopen Signal'
-      },
-      {
-        id: 'SIG-415',
-        title: 'Consolidate SSO session refresh into background worker',
-        source: 'GitHub PR #804 · Security',
-        owner: 'Lina R.',
-        eta: 'Shipped',
-        status: 'Resolved',
+        id: 'MOD-FIN',
+        title: 'Finance, General Ledger & Multi-Entity Accounting',
+        source: 'Odoo Accounting · Custom Ledger Rules',
+        owner: 'Finance Practice',
+        eta: 'Phase 1 Core',
+        status: 'Production Ready',
         done: true,
-        notes: 'Verified across 3 staging tenants with zero dropped token renewals. Linked to Release v2.4.1.',
-        actionLabel: 'Mark Signal Resolved',
-        doneLabel: 'Reopen Signal'
+        notes: 'Automated journal entries from sales, purchases, and stock moves with multi-currency support, bank feeds, and instant P&L or balance sheet reporting.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
+      },
+      {
+        id: 'MOD-TAX',
+        title: 'Tax Compliance, Invoicing & Audit Controls',
+        source: 'Local Fiscal Rules · Approval Workflows',
+        owner: 'Compliance Lead',
+        eta: 'Phase 1 Core',
+        status: 'Production Ready',
+        done: true,
+        notes: 'Role-based invoice approvals, localized tax templates, electronic invoicing exports, and immutable audit logs ready for statutory inspections.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
+      },
+      {
+        id: 'MOD-TRE',
+        title: 'Treasury, Budgets & Automated Bank Reconciliation',
+        source: 'Bank API Bridge · Cash Forecasting',
+        owner: 'ERP Architect',
+        eta: 'Week 3–4',
+        status: 'Configurable',
+        done: false,
+        notes: 'Matches incoming customer payments and vendor disbursements automatically while tracking department budgets against real commitments.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       }
     ],
-    pulse: [
+    supply: [
       {
-        id: 'REL-241',
-        title: 'v2.4.2 Core Workspace & Keyboard Navigation',
-        source: '12 PRs merged · All checks green',
-        owner: 'Release Train A',
-        eta: 'Ready to ship',
-        status: 'Verified',
+        id: 'MOD-INV',
+        title: 'Multi-Warehouse Inventory & Barcode Operations',
+        source: 'Odoo Inventory · RF Scanners',
+        owner: 'Supply Chain Lead',
+        eta: 'Phase 1 Core',
+        status: 'Production Ready',
         done: true,
-        notes: 'Migration checks, smoke tests, and changelog notes are signed off. Zero blocking regressions detected.',
-        actionLabel: 'Approve Release Gate',
-        doneLabel: 'Hold Release'
+        notes: 'Real-time lot/serial traceability, automated reorder rules, cross-warehouse transfers, and handheld barcode receiving and picking.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       },
       {
-        id: 'REL-242',
-        title: 'v2.4.3 Billing Webhook Hardening',
-        source: '4 PRs · 1 pending approval',
-        owner: 'Platform Squad',
-        eta: 'Thu 10:00 UTC',
-        status: 'Awaiting sign-off',
+        id: 'MOD-MRP',
+        title: 'Manufacturing, Bills of Materials & Work Centers',
+        source: 'Odoo MRP · Custom Shop-Floor UI',
+        owner: 'Manufacturing Practice',
+        eta: 'Week 4–6',
+        status: 'Configurable',
         done: false,
-        notes: 'Staging load test passed at 4,200 req/s. Waiting on final security reviewer approval before production promotion.',
-        actionLabel: 'Approve Release Gate',
-        doneLabel: 'Hold Release'
+        notes: 'Multi-level BOMs, routing schedules, raw material reservations, scrap tracking, and real-time production cost per batch.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       },
       {
-        id: 'REL-243',
-        title: 'v2.5.0 Decision Graph Export API',
-        source: '7 PRs · Beta customers opted in',
-        owner: 'Core API',
-        eta: 'Next Tuesday',
-        status: 'In soak test',
+        id: 'MOD-PRO',
+        title: 'Procurement, RFQs & Vendor Cost Control',
+        source: 'Automated Purchase Orders · 3-Way Match',
+        owner: 'Operations Lead',
+        eta: 'Week 2–3',
+        status: 'Configurable',
         done: false,
-        notes: 'Markdown and JSON schema exporters running cleanly in shadow mode across 18 design-partner workspaces.',
-        actionLabel: 'Approve Release Gate',
-        doneLabel: 'Hold Release'
+        notes: 'Compare vendor price lists, enforce purchase approval thresholds, and verify PO vs. receipt vs. vendor bill before payout.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       }
     ],
-    decisions: [
+    people: [
       {
-        id: 'ADR-089',
-        title: 'Use append-only event log for cross-tool status sync',
-        source: 'Signed off by Architecture Council',
-        owner: 'Sami H.',
-        eta: 'Accepted',
-        status: 'Recorded',
-        done: true,
-        notes: 'Eliminates race conditions between GitHub webhook bursts and manual Linear state updates. Full replayability guaranteed.',
-        actionLabel: 'Confirm Decision',
-        doneLabel: 'Flag for Review'
-      },
-      {
-        id: 'ADR-091',
-        title: 'Default workspace digests to once-daily morning summary',
-        source: 'Product · Customer Advisory',
-        owner: 'Maya D.',
-        eta: 'Under review',
-        status: 'Proposed',
+        id: 'MOD-HRP',
+        title: 'HR, Payroll, Attendance & Expense Workflows',
+        source: 'Odoo HR · Custom Payroll Engine',
+        owner: 'People Systems',
+        eta: 'Week 4–5',
+        status: 'Configurable',
         done: false,
-        notes: 'Reduces Slack interruption volume by 71% in pilot cohorts while keeping urgent P0 alerts immediate.',
-        actionLabel: 'Confirm Decision',
-        doneLabel: 'Flag for Review'
+        notes: 'Employee contracts, biometric/badge attendance sync, leave approvals, expense reimbursements, and automated monthly payslip runs.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       },
       {
-        id: 'ADR-092',
-        title: 'Zero-retention policy for raw repository source blobs',
-        source: 'Trust & Compliance',
-        owner: 'Security Team',
-        eta: 'Accepted',
-        status: 'Recorded',
+        id: 'MOD-CRM',
+        title: 'CRM, B2B Quotations & Order Pipeline',
+        source: 'Sales Automation · E-Commerce Sync',
+        owner: 'Commercial Lead',
+        eta: 'Phase 1 Core',
+        status: 'Production Ready',
         done: true,
-        notes: 'Aymo indexes only commit metadata, PR summaries, and issue links—never storing customer source files on disk.',
-        actionLabel: 'Confirm Decision',
-        doneLabel: 'Flag for Review'
+        notes: 'Unified lead pipeline, custom price-tier quotes, instant conversion from quote to sales order, and live margin visibility.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
+      },
+      {
+        id: 'MOD-POS',
+        title: 'Omnichannel Point of Sale (POS) & Retail Sync',
+        source: 'Offline-Resilient POS · Stock Bridge',
+        owner: 'Retail & IT Team',
+        eta: 'Week 3–4',
+        status: 'Configurable',
+        done: false,
+        notes: 'Fast checkout terminals synced directly with central inventory and accounting, supporting thermal printers, loyalty rules, and multi-store cash closing.',
+        actionLabel: 'Include in ERP Scope',
+        doneLabel: 'Included in Scope'
       }
     ]
   };
 
-  let currentView = 'triage';
-  let selectedId = WORKSPACE_DATA.triage[0].id;
+  let currentView = 'finance';
+  let selectedId = WORKSPACE_DATA.finance[0].id;
 
   const header = document.getElementById('site-header');
   const mobileBtn = document.getElementById('mobile-menu-btn');
@@ -158,7 +158,7 @@
     }
 
     const doneCount = items.filter((item) => item.done).length;
-    workspaceSummary.innerHTML = `<span class="mono">${items.length} items &middot; ${doneCount} completed</span>`;
+    workspaceSummary.innerHTML = `<span class="mono">${items.length} modules &middot; ${doneCount} scoped</span>`;
 
     workspaceList.innerHTML = '';
     items.forEach((item) => {
@@ -168,7 +168,7 @@
       btn.innerHTML = `
         <div class="signal-row-top">
           <span class="signal-id">${item.id}</span>
-          <span class="signal-state ${item.done ? 'done' : 'active-flag'}">${item.done ? 'Completed' : item.status}</span>
+          <span class="signal-state ${item.done ? 'done' : 'active-flag'}">${item.done ? 'In Scope' : item.status}</span>
         </div>
         <div class="signal-title">${item.title}</div>
         <div class="signal-meta">${item.source} &middot; ${item.owner}</div>
@@ -190,20 +190,20 @@
       <div>
         <dl class="inspector-facts">
           <div>
-            <dt>Owner</dt>
+            <dt>Practice Lead</dt>
             <dd>${active.owner}</dd>
           </div>
           <div>
-            <dt>Target window</dt>
+            <dt>Delivery Window</dt>
             <dd>${active.eta}</dd>
           </div>
           <div>
-            <dt>State</dt>
-            <dd>${active.done ? 'Completed' : active.status}</dd>
+            <dt>Status</dt>
+            <dd>${active.done ? 'Included in Scope' : active.status}</dd>
           </div>
           <div>
-            <dt>Audit trail</dt>
-            <dd>Verified</dd>
+            <dt>Stack Options</dt>
+            <dd>Odoo / Custom ERP</dd>
           </div>
         </dl>
         <div style="margin-top: 16px;">
@@ -239,7 +239,7 @@
 
   renderWorkspace();
 
-  // Impact Calculator
+  // Consolidation & ROI Estimator
   const teamRange = document.getElementById('team-size-range');
   const hoursRange = document.getElementById('triage-hours-range');
   const teamOutput = document.getElementById('team-size-output');
@@ -249,16 +249,16 @@
   const calcAnnual = document.getElementById('calc-annual-value');
 
   function updateCalculator() {
-    const seats = Number(teamRange.value);
+    const users = Number(teamRange.value);
     const hrs = Number(hoursRange.value);
-    const savedWeekly = Math.round(seats * hrs * 0.6);
+    const savedWeekly = Math.round(users * hrs * 0.65);
     const quarterDays = Math.round((savedWeekly * 13) / 8);
-    const annualValue = Math.round(savedWeekly * 52 * 85);
+    const annualValue = Math.round(savedWeekly * 52 * 45);
 
-    teamOutput.textContent = `${seats} seats`;
+    teamOutput.textContent = `${users} users`;
     hoursOutput.textContent = `${hrs.toFixed(1)} hrs`;
     calcWeekly.textContent = `${savedWeekly.toLocaleString()} hrs / wk`;
-    calcQuarter.textContent = `Equivalent to ${quarterDays.toLocaleString()} full engineering days per quarter`;
+    calcQuarter.textContent = `Equivalent to ${quarterDays.toLocaleString()} full staff working days per quarter`;
     calcAnnual.textContent = `$${annualValue.toLocaleString()}`;
   }
 
@@ -268,10 +268,10 @@
     updateCalculator();
   }
 
-  // Billing Toggle
+  // Engagement Mode Toggle
   const billingBtns = document.querySelectorAll('.billing-btn');
-  const proPriceAmount = document.getElementById('pro-price-amount');
-  const proPricePeriod = document.getElementById('pro-price-period');
+  const priceAmounts = document.querySelectorAll('.price-amount[data-project]');
+  const pricePeriods = document.querySelectorAll('.price-period[data-project-period]');
 
   billingBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -281,12 +281,12 @@
         b.classList.toggle('active', active);
         b.setAttribute('aria-pressed', String(active));
       });
-      if (proPriceAmount && proPricePeriod) {
-        proPriceAmount.textContent = mode === 'annual' ? proPriceAmount.dataset.annual : proPriceAmount.dataset.monthly;
-        proPricePeriod.textContent = mode === 'annual'
-          ? 'per seat / month, billed annually'
-          : 'per seat / month, billed monthly';
-      }
+      priceAmounts.forEach((el) => {
+        el.textContent = mode === 'project' ? el.dataset.project : el.dataset.retainer;
+      });
+      pricePeriods.forEach((el) => {
+        el.textContent = mode === 'project' ? el.dataset.projectPeriod : el.dataset.retainerPeriod;
+      });
     });
   });
 
@@ -307,7 +307,7 @@
     });
   });
 
-  // Waitlist & Access Modals
+  // Consultation Request Forms & Modals
   const accessModal = document.getElementById('access-modal');
   const closeAccessBtn = document.getElementById('close-access-modal');
   const modalPlanSelect = document.getElementById('modal-plan');
@@ -322,17 +322,17 @@
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email).trim());
   }
 
-  function makeReservationCode(email) {
+  function makeReferenceCode(email) {
     let hash = 0;
     for (let i = 0; i < email.length; i += 1) {
       hash = (hash * 31 + email.charCodeAt(i)) % 9000;
     }
-    return `AYMO-${1000 + hash}`;
+    return `AYMO-ERP-${1000 + hash}`;
   }
 
-  function openAccessModal(plan = 'Pro') {
+  function openAccessModal(plan = 'Full ERP Rollout') {
     if (modalPlanSelect) modalPlanSelect.value = plan;
-    if (modalPlanLabel) modalPlanLabel.textContent = `${plan} Plan`;
+    if (modalPlanLabel) modalPlanLabel.textContent = plan;
     modalFeedback.textContent = '';
     modalFeedback.className = 'form-feedback';
     accessModal.removeAttribute('hidden');
@@ -347,28 +347,28 @@
 
   document.querySelectorAll('[data-open-modal]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      openAccessModal(btn.dataset.openModal || 'Pro');
+      openAccessModal(btn.dataset.openModal || 'Full ERP Rollout');
     });
   });
 
   if (modalPlanSelect) {
     modalPlanSelect.addEventListener('change', () => {
-      if (modalPlanLabel) modalPlanLabel.textContent = `${modalPlanSelect.value} Plan`;
+      if (modalPlanLabel) modalPlanLabel.textContent = modalPlanSelect.value;
     });
   }
 
   closeAccessBtn?.addEventListener('click', closeAllModals);
 
-  const savedReservation = localStorage.getItem('aymo_reservation');
-  if (savedReservation && inlineFeedback) {
+  const savedInquiry = localStorage.getItem('aymo_erp_inquiry');
+  if (savedInquiry && inlineFeedback) {
     try {
-      const parsed = JSON.parse(savedReservation);
+      const parsed = JSON.parse(savedInquiry);
       if (parsed && parsed.code && parsed.email) {
         inlineFeedback.className = 'form-feedback success';
-        inlineFeedback.textContent = `Workspace reserved for ${parsed.email} · Reservation code ${parsed.code}`;
+        inlineFeedback.textContent = `Consultation saved for ${parsed.email} · Reference ${parsed.code}`;
       }
     } catch {
-      localStorage.removeItem('aymo_reservation');
+      localStorage.removeItem('aymo_erp_inquiry');
     }
   }
 
@@ -382,10 +382,10 @@
         inlineEmail.focus();
         return;
       }
-      const code = makeReservationCode(email);
-      localStorage.setItem('aymo_reservation', JSON.stringify({ email, code, plan: 'Early Access' }));
+      const code = makeReferenceCode(email);
+      localStorage.setItem('aymo_erp_inquiry', JSON.stringify({ email, code, plan: 'ERP Consultation' }));
       inlineFeedback.className = 'form-feedback success';
-      inlineFeedback.textContent = `Reserved! Your Aymo workspace code is ${code} (${email}).`;
+      inlineFeedback.textContent = `Request logged! Reference ${code} (${email}).`;
       inlineForm.reset();
     });
   }
@@ -396,21 +396,22 @@
       const name = document.getElementById('modal-name').value.trim();
       const email = document.getElementById('modal-email').value.trim();
       const team = document.getElementById('modal-team').value.trim();
+      const focus = document.getElementById('modal-focus')?.value.trim() || '';
       const plan = modalPlanSelect.value;
 
       if (!name || !team || !isValidEmail(email)) {
         modalFeedback.className = 'form-feedback error';
-        modalFeedback.textContent = 'Please enter your name, workspace slug, and a valid email.';
+        modalFeedback.textContent = 'Please enter your name, company name, and a valid work email.';
         return;
       }
 
-      const code = makeReservationCode(email);
-      localStorage.setItem('aymo_reservation', JSON.stringify({ name, email, team, plan, code }));
+      const code = makeReferenceCode(email);
+      localStorage.setItem('aymo_erp_inquiry', JSON.stringify({ name, email, team, plan, focus, code }));
       modalFeedback.className = 'form-feedback success';
-      modalFeedback.textContent = `Confirmed for "${team}" (${plan}). Reservation code: ${code}.`;
+      modalFeedback.textContent = `Confirmed for ${team} (${plan}). Reference: ${code}.`;
       if (inlineFeedback) {
         inlineFeedback.className = 'form-feedback success';
-        inlineFeedback.textContent = `Workspace "${team}" reserved · Code ${code}`;
+        inlineFeedback.textContent = `Consultation saved for ${team} · Reference ${code}`;
       }
     });
   }
@@ -423,24 +424,24 @@
 
   const INFO_COPY = {
     security: {
-      title: 'Security Overview',
+      title: 'Security & Hosting',
       paragraphs: [
-        'Aymo uses read-scoped GitHub App permissions and indexes pull request metadata, status checks, and decision links without retaining source repository blobs on disk.',
-        'All traffic is encrypted with TLS 1.3 in transit and AES-256 at rest, with SAML SSO and SCIM available on Scale workspaces.'
+        'Aymo deploys Odoo and custom ERP stacks on isolated cloud environments or your own on-premise servers with TLS encryption, firewall hardening, and automated off-site backups.',
+        'Role-based access control and audit logs ensure financial, HR, and inventory records remain protected and traceable.'
       ]
     },
     privacy: {
-      title: 'Privacy Commitment',
+      title: 'Data Confidentiality',
       paragraphs: [
-        'We never sell workspace telemetry or train public models on your team discussions, release notes, or engineering decisions.',
-        'Workspace owners can export or permanently delete all organization records in Markdown or JSON format at any time.'
+        'Your company ledgers, customer lists, supplier pricing, and custom ERP source code remain strictly your property under mutual NDA.',
+        'All staging databases used during migration are sanitized and isolated from public networks.'
       ]
     },
     terms: {
-      title: 'Terms of Service',
+      title: 'SLA & Engagement Terms',
       paragraphs: [
-        'Starter workspaces are free up to 5 seats with no credit card required. Paid Pro workspaces include a 14-day evaluation period and prorated seat adjustments.',
-        'Service uptime targets and enterprise data residency terms are governed by your workspace agreement.'
+        'Discovery audits deliver fixed-scope architecture blueprints and milestone estimates before implementation starts.',
+        'Managed ERP & IT retainers include guaranteed response SLAs, proactive server monitoring, and scheduled upgrade windows.'
       ]
     }
   };
@@ -465,13 +466,13 @@
   const cmdResults = document.getElementById('cmd-results');
 
   const COMMANDS = [
-    { label: 'Jump to Interactive Workflow', tag: 'Section', run: () => { window.location.hash = '#workflow'; } },
-    { label: 'Switch to Signal Triage View', tag: 'Action', run: () => { document.getElementById('tab-triage')?.click(); window.location.hash = '#workflow'; } },
-    { label: 'Switch to Release Pulse View', tag: 'Action', run: () => { document.getElementById('tab-pulse')?.click(); window.location.hash = '#workflow'; } },
-    { label: 'Switch to Decision Log View', tag: 'Action', run: () => { document.getElementById('tab-decisions')?.click(); window.location.hash = '#workflow'; } },
-    { label: 'Open Focus Impact Calculator', tag: 'Section', run: () => { window.location.hash = '#calculator'; } },
-    { label: 'View Pricing Plans', tag: 'Section', run: () => { window.location.hash = '#pricing'; } },
-    { label: 'Request Early Access', tag: 'Modal', run: () => { openAccessModal('Pro'); } }
+    { label: 'Explore Finance & Tax Compliance Module', tag: 'Module', run: () => { document.getElementById('tab-finance')?.click(); window.location.hash = '#workflow'; } },
+    { label: 'Explore Inventory & Manufacturing (MRP)', tag: 'Module', run: () => { document.getElementById('tab-supply')?.click(); window.location.hash = '#workflow'; } },
+    { label: 'Explore HR, Payroll, CRM & POS', tag: 'Module', run: () => { document.getElementById('tab-people')?.click(); window.location.hash = '#workflow'; } },
+    { label: 'View Odoo, Custom ERP & IT Services', tag: 'Section', run: () => { window.location.hash = '#workspace'; } },
+    { label: 'Open ERP Consolidation ROI Estimator', tag: 'Section', run: () => { window.location.hash = '#calculator'; } },
+    { label: 'Compare Implementation & Retainer Models', tag: 'Section', run: () => { window.location.hash = '#pricing'; } },
+    { label: 'Book an ERP Consultation / Audit', tag: 'Modal', run: () => { openAccessModal('Full ERP Rollout'); } }
   ];
 
   function renderCommands(query = '') {
