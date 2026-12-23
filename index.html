@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aymo — Precision Workflow Intelligence for Product Teams</title>
+  <meta name="description" content="Aymo turns scattered engineering, design, and customer signals into calm, verifiable execution. Built for modern product teams." />
+  <meta property="og:title" content="Aymo — Precision Workflow Intelligence for Product Teams" />
+  <meta property="og:description" content="Turn scattered team signals into shipped work without endless status meetings." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141619'/%3E%3Cpath d='M9 23L16 8l7 15h-3.4l-1.5-3.4h-4.2L12.4 23H9zm5.9-6.2h2.2L16 14.1l-1.1 2.7z' fill='%23FAF8F4'/%3E%3Ccircle cx='24' cy='9' r='2.5' fill='%231E4AD9'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aymo home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#141619" />
+          <path d="M9.2 23L16 8.4L22.8 23H19.4L17.9 19.6H14.1L12.6 23H9.2ZM14.9 16.8H17.1L16 14.1L14.9 16.8Z" fill="#FAF8F4" />
+          <circle cx="24.2" cy="8.8" r="2.4" fill="#1E4AD9" />
+        </svg>
+        <span class="brand-name">Aymo</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#workspace">Architecture</a>
+        <a href="#calculator">Impact</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cmd-trigger" id="open-cmd-btn" aria-label="Open command palette">
+          <span>Quick jump</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="header-cta-btn" data-open-modal="Starter">
+          Request Access
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#workspace">Architecture</a>
+        <a href="#calculator">Impact</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="btn btn-primary btn-full" data-open-modal="Pro">Request Early Access</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Aymo Workspace &middot; Release 2.4</p>
+          <h1>Turn scattered team signals into <em>shipped</em> work.</h1>
+          <p class="hero-lead">
+            Aymo unifies pull requests, customer feedback, and release decisions into one calm operating cadence—eliminating daily status meetings without losing engineering rigor.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="hero-start-btn" data-open-modal="Pro">
+              Request Early Access
+            </button>
+            <a href="#workflow" class="btn btn-secondary">
+              Explore live workspace
+            </a>
+          </div>
+          <div class="hero-metrics" aria-label="Key product outcomes">
+            <div class="metric-item">
+              <span class="metric-value">6.4 hrs</span>
+              <span class="metric-label">Saved per engineer weekly</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">99.4%</span>
+              <span class="metric-label">Release readiness accuracy</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">&lt; 4 min</span>
+              <span class="metric-label">GitHub &amp; Slack sync setup</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="showcase-frame">
+            <img
+              src="assets/hero-showcase.jpg"
+              alt="Aymo software workspace interface showing release timeline, active tasks, and workflow telemetry"
+              width="1280"
+              height="720"
+              loading="eager"
+            />
+            <figcaption class="showcase-caption">
+              <span>Live operating canvas</span>
+              <span class="mono">SYNC: GITHUB &middot; LINEAR &middot; SLACK</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container trust-strip" aria-label="Teams running on Aymo">
+        <span class="trust-label">Trusted by product &amp; platform teams at</span>
+        <ul class="trust-logos">
+          <li>NORDIK LABS</li>
+          <li>KESTREL PAY</li>
+          <li>VESPERA AI</li>
+          <li>SOLIS CLOUD</li>
+          <li>MERIDIAN OPS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section workflow-section" id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Interactive Workspace</p>
+            <h2>One surface from signal to production.</h2>
+          </div>
+          <p class="section-desc">
+            Switch views below to inspect how Aymo structures incoming signals, tracks release readiness, and preserves architectural decisions. Click any item to toggle its state.
+          </p>
+        </div>
+
+        <div class="workspace-shell">
+          <div class="workspace-topbar">
+            <div class="tab-group" role="tablist" aria-label="Aymo workspace views">
+              <button type="button" class="tab-btn active" role="tab" id="tab-triage" aria-selected="true" aria-controls="panel-workspace" data-view="triage">
+                Signal Triage
+              </button>
+              <button type="button" class="tab-btn" role="tab" id="tab-pulse" aria-selected="false" aria-controls="panel-workspace" data-view="pulse">
+                Release Pulse
+              </button>
+              <button type="button" class="tab-btn" role="tab" id="tab-decisions" aria-selected="false" aria-controls="panel-workspace" data-view="decisions">
+                Decision Log
+              </button>
+            </div>
+            <div class="workspace-status" id="workspace-summary" aria-live="polite">
+              <span class="mono">3 signals &middot; 1 resolved</span>
+            </div>
+          </div>
+
+          <div class="workspace-body" id="panel-workspace" role="tabpanel" aria-labelledby="tab-triage">
+            <div class="workspace-list" id="workspace-list"></div>
+            <aside class="workspace-inspector" id="workspace-inspector" aria-live="polite"></aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section architecture-section" id="workspace">
+      <div class="container split-layout">
+        <div class="split-visual">
+          <figure class="still-frame">
+            <img
+              src="assets/workflow-still.jpg"
+              alt="Tactile architectural composition illustrating synchronized workflow channels in Aymo"
+              width="1024"
+              height="768"
+              loading="eager"
+            />
+          </figure>
+        </div>
+
+        <div class="split-content">
+          <p class="eyebrow">Design Philosophy</p>
+          <h2>Built for clarity, not notification fatigue.</h2>
+          <p class="split-intro">
+            Most work tools multiply noise. Aymo acts as an editorial layer above your repositories and conversations—surfacing only what requires human judgment.
+          </p>
+
+          <div class="pillar-list">
+            <article class="pillar-item">
+              <span class="pillar-index mono">01</span>
+              <div>
+                <h3>Zero-noise signal routing</h3>
+                <p>Duplicate alerts, stale threads, and automated bot chatter are collapsed before they ever reach an engineer's focus block.</p>
+              </div>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-index mono">02</span>
+              <div>
+                <h3>Deterministic release gates</h3>
+                <p>Every deployment cycle verifies linked PR checks, migration notes, and stakeholder sign-offs in a single immutable ledger.</p>
+              </div>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-index mono">03</span>
+              <div>
+                <h3>Searchable institutional memory</h3>
+                <p>When priorities shift six months later, Aymo links the shipped commit directly back to the customer conversation and decision memo.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="container calculator-grid">
+        <div class="calculator-copy">
+          <p class="eyebrow">Impact Estimator</p>
+          <h2>Quantify the focus your team wins back.</h2>
+          <p>
+            Adjust your team size and weekly triage overhead to see how much uninterrupted engineering time Aymo recovers across a quarter.
+          </p>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="team-size-range">Product &amp; engineering seats</label>
+              <output class="mono" id="team-size-output" for="team-size-range">24 seats</output>
+            </div>
+            <input type="range" id="team-size-range" min="5" max="150" value="24" step="1" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label for="triage-hours-range">Status &amp; triage overhead per person / week</label>
+              <output class="mono" id="triage-hours-output" for="triage-hours-range">5.5 hrs</output>
+            </div>
+            <input type="range" id="triage-hours-range" min="2" max="15" value="5.5" step="0.5" />
+          </div>
+        </div>
+
+        <div class="calculator-results" aria-live="polite">
+          <div class="result-primary">
+            <span class="result-kicker">Reclaimed focus capacity</span>
+            <div class="result-number" id="calc-weekly-hours">79 hrs / wk</div>
+            <p class="result-sub" id="calc-quarter-days">Equivalent to 128 full engineering days per quarter</p>
+          </div>
+
+          <dl class="result-breakdown">
+            <div>
+              <dt>Annual focus value</dt>
+              <dd class="mono" id="calc-annual-value">$349,440</dd>
+            </div>
+            <div>
+              <dt>Meetings eliminated</dt>
+              <dd class="mono" id="calc-meetings-cut">~60% reduction</dd>
+            </div>
+            <div>
+              <dt>Cycle time lift</dt>
+              <dd class="mono">1.4&times; faster ship cadence</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="pricing-header">
+          <div>
+            <p class="eyebrow">Transparent Pricing</p>
+            <h2>Start calm. Scale without surprises.</h2>
+          </div>
+
+          <div class="billing-toggle" role="group" aria-label="Billing frequency">
+            <button type="button" class="billing-btn active" id="bill-annual" data-billing="annual" aria-pressed="true">
+              Annual <span class="save-tag">Save 20%</span>
+            </button>
+            <button type="button" class="billing-btn" id="bill-monthly" data-billing="monthly" aria-pressed="false">
+              Monthly
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Starter</h3>
+              <p>For small founding teams aligning their first product launches.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-annual="$0" data-monthly="$0">$0</span>
+              <span class="price-period">forever &middot; up to 5 seats</span>
+            </div>
+            <ul class="plan-features">
+              <li>1 connected GitHub organization</li>
+              <li>Signal Triage &amp; Decision Log</li>
+              <li>30-day audit history</li>
+              <li>Slack digest notifications</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-full" data-open-modal="Starter">
+              Start Free Workspace
+            </button>
+          </article>
+
+          <article class="plan-card plan-featured">
+            <div class="plan-head">
+              <div class="plan-title-row">
+                <h3>Pro</h3>
+                <span class="plan-badge">Most Popular</span>
+              </div>
+              <p>For growing product orgs shipping weekly across multiple squads.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" id="pro-price-amount" data-annual="$14" data-monthly="$18">$14</span>
+              <span class="price-period" id="pro-price-period">per seat / month, billed annually</span>
+            </div>
+            <ul class="plan-features">
+              <li>Unlimited repositories &amp; squads</li>
+              <li>Automated Release Pulse gates</li>
+              <li>Unlimited decision history &amp; search</li>
+              <li>Two-way Linear, Jira &amp; Figma sync</li>
+              <li>Priority engineering support</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-full" data-open-modal="Pro">
+              Request Pro Access
+            </button>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Scale</h3>
+              <p>For regulated teams needing custom governance and dedicated SLA.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount" data-annual="Custom" data-monthly="Custom">Custom</span>
+              <span class="price-period">volume licensing &amp; dedicated onboarding</span>
+            </div>
+            <ul class="plan-features">
+              <li>SAML SSO &amp; SCIM provisioning</li>
+              <li>Custom retention &amp; data residency</li>
+              <li>Dedicated solutions architect</li>
+              <li>99.95% uptime SLA</li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-full" data-open-modal="Scale">
+              Talk to Founders
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Questions</p>
+          <h2>Everything teams ask before switching.</h2>
+          <p>Can't find what you need? Reserve early access and reply directly to your onboarding confirmation.</p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>How does Aymo connect without disrupting our current GitHub flow?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Aymo installs as a read-first GitHub App in under four minutes. Engineers keep working in pull requests, commits, and branches exactly as they do today—Aymo synthesizes state changes automatically without mandatory form fields.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Does Aymo replace Linear, Jira, or Slack?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>No. Aymo acts as the calm coordination layer across them. It links customer feedback from Slack or support queues directly to issues in Linear/Jira and PRs in GitHub, so leadership and builders share one truthful release view.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How is our source code and workspace data secured?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Aymo only indexes pull request metadata, diff summaries, and linked issue context—never storing raw proprietary codebases on disk long-term. All workspace traffic is encrypted in transit (TLS 1.3) and at rest (AES-256).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can we export our decision logs anytime?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. Every Decision Log entry, release pulse note, and audit trail exports cleanly to standard Markdown or JSON with a single click—zero lock-in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-banner" id="waitlist">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <p class="eyebrow">Early Access</p>
+          <h2>Bring calm momentum to your next release cycle.</h2>
+          <p>Join product teams onboarding to Aymo 2.4 this month. Takes 30 seconds to reserve your team slug.</p>
+        </div>
+
+        <form class="inline-waitlist" id="inline-waitlist-form" novalidate>
+          <div class="inline-fields">
+            <label class="sr-only" for="waitlist-email">Work email</label>
+            <input type="email" id="waitlist-email" name="email" placeholder="you@company.com" required autocomplete="email" />
+            <button type="submit" class="btn btn-primary">Reserve Workspace</button>
+          </div>
+          <p class="form-feedback" id="inline-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#141619" />
+            <path d="M9.2 23L16 8.4L22.8 23H19.4L17.9 19.6H14.1L12.6 23H9.2ZM14.9 16.8H17.1L16 14.1L14.9 16.8Z" fill="#FAF8F4" />
+            <circle cx="24.2" cy="8.8" r="2.4" fill="#1E4AD9" />
+          </svg>
+          <span class="brand-name">Aymo</span>
+        </a>
+        <p class="footer-tagline">Precision workflow intelligence for modern product teams.</p>
+        <p class="status-line"><span class="status-dot" aria-hidden="true"></span> All systems operational &middot; v2.4</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#workflow">Signal Triage</a>
+        <a href="#workspace">Architecture</a>
+        <a href="#calculator">Focus Calculator</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#faq">Documentation &amp; FAQ</a>
+        <a href="https://github.com/barkat20/aymo-website" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <button type="button" class="link-btn" data-open-modal="Pro">Request Early Access</button>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal &amp; Trust</h4>
+        <button type="button" class="link-btn" data-info-modal="security">Security Overview</button>
+        <button type="button" class="link-btn" data-info-modal="privacy">Privacy Commitment</button>
+        <button type="button" class="link-btn" data-info-modal="terms">Terms of Service</button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Aymo Labs. All rights reserved.</span>
+      <span class="mono">Crafted for high-signal teams</span>
+    </div>
+  </footer>
+
+  <!-- Early Access Modal -->
+  <div class="modal-backdrop" id="access-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" id="modal-plan-label">Pro Plan</p>
+          <h3 id="modal-title">Reserve your Aymo workspace</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-access-modal" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="modal-waitlist-form" novalidate>
+        <div class="field-group">
+          <label for="modal-name">Your name</label>
+          <input type="text" id="modal-name" name="name" placeholder="Amira Benali" required />
+        </div>
+        <div class="field-group">
+          <label for="modal-email">Work email</label>
+          <input type="email" id="modal-email" name="email" placeholder="amira@company.com" required />
+        </div>
+        <div class="field-row">
+          <div class="field-group">
+            <label for="modal-team">Workspace name</label>
+            <input type="text" id="modal-team" name="team" placeholder="aymo-product" required />
+          </div>
+          <div class="field-group">
+            <label for="modal-plan">Selected plan</label>
+            <select id="modal-plan" name="plan">
+              <option value="Starter">Starter ($0)</option>
+              <option value="Pro" selected>Pro ($14/seat)</option>
+              <option value="Scale">Scale (Custom)</option>
+            </select>
+          </div>
+        </div>
+        <p class="form-feedback" id="modal-feedback" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Info Modal (Security / Privacy / Terms) -->
+  <div class="modal-backdrop" id="info-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+      <div class="modal-header">
+        <h3 id="info-modal-title">Security Overview</h3>
+        <button type="button" class="modal-close" id="close-info-modal" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="info-modal-body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette -->
+  <div class="modal-backdrop" id="cmd-modal" hidden>
+    <div class="modal-dialog cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation command palette">
+      <div class="cmd-input-wrap">
+        <input type="text" id="cmd-search" placeholder="Jump to section, switch view, or request access..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-results" id="cmd-results"></ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
